@@ -1,0 +1,15 @@
+server:
+  port: 8084
+
+spring:
+  application:
+    name: trazabilidad
+  data:
+    mongodb:
+      uri: ${MONGO_URI:mongodb://localhost:27017/trazabilidad_db}
+      auto-index-creation: true
+
+app:
+  jwt:
+    # DEBE ser exactamente el mismo secreto que usan los demás microservicios.
+    secret: ${JWT_SECRET:cambia-este-secreto-por-uno-largo-y-seguro-123456}
